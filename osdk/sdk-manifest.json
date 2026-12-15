@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-214-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco2145",
+  "ontologySha256": "210c06764c1f27c74a3a4bc3330314e415e47aef38dc8b804013210bd8ea71e6",
+  "ontologyMetadataSha256": "559af6aadafdb677a933a02a7f4dede65b7766315a46082f4c05c27337999c93",
+  "sdkTreeSha256": "93e611276ecff7050598a815547215629f32deecdb08bb896cd97d58577d6226",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "5ca79f4d174a435162b913f284eb15031beeaa5d5ac0439ec1597a16e6094c53"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "7f02f803224732a0b715ce41afa1b6f8bcb519f3d2a7bfc1097efe1af9dbbaba"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "90367b363d48f2ad87c1810cdaf2e966e5918046fc795df80b22827328585b53"
+    },
+    {
+      "path": "sdk/ontology/actions/draftDesignProposal.ts",
+      "sha256": "da659565e429f23f1f0f95a474fc163544765d512df3d2fdec6e51b17c983412"
+    },
+    {
+      "path": "sdk/ontology/actions/issueProcessSafetyCertification.ts",
+      "sha256": "0000cca1dfea552e0e43250cb00ed8a3d1874016c5cf0e9283dd963a4631ae07"
+    },
+    {
+      "path": "sdk/ontology/actions/logAuditLedgerEntry.ts",
+      "sha256": "dbb83d107235e65344fde051f143f838cf3856a60ae831041b4dcd00ccdcda7c"
+    },
+    {
+      "path": "sdk/ontology/actions/registerChemicalProcessProject.ts",
+      "sha256": "6c00db498719f1c08276c6cacc6b65bce004042c09d866aef1db7b84da0218b4"
+    },
+    {
+      "path": "sdk/ontology/actions/submitGovernanceDecision.ts",
+      "sha256": "ff0d9048958bdf89b55bb4eed249f01f7a96c86a2355cee01c112ccaff57ae1d"
+    },
+    {
+      "path": "sdk/ontology/actions/verifyProjectRegistration.ts",
+      "sha256": "80e65e21e28f425bff1388781ee8ccdbd475be423b103b45a84b677e46779cf5"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "43135ba27cbe11872ae33ce886a1f21cc56e02feecab8b32c40544bc10c290a9"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "59afd4c4e46079f206019ee44d77542c93d8d5d0b38c5203901dde4e91fe4554"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "089da5a9ea1e8727ecd8500a1e2bf1696a84d56af8d9e7177853a1dc5cbd8881"
+    },
+    {
+      "path": "sdk/ontology/objects/ChemicalProcessProject.ts",
+      "sha256": "6a6a6d3c087d5aeec50531a772d034deac1b77ef7fd88f9bdd24595ece209d72"
+    },
+    {
+      "path": "sdk/ontology/objects/DesignProposal.ts",
+      "sha256": "3274775b929b1661ae9b5bf10752c5b9f0733bd8c8550ed4d70f840bad7c71f9"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernanceDecision.ts",
+      "sha256": "162aa4866c971956389ed85bf0e57ea14f870f25cd3f3e8bccb6e8fcc452ab08"
+    },
+    {
+      "path": "sdk/ontology/objects/ProcessSafetyCertification.ts",
+      "sha256": "ff560c29761400877a10356587112f0120a57dabfc44888a28bfd6a752bacad5"
+    },
+    {
+      "path": "sdk/ontology/objects/SafetyReviewRecord.ts",
+      "sha256": "7941ca6c23fb87ba8f15bcd414b27a56ef113ab85b98c8d36bc50a3655fecf46"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
