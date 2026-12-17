@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { DesignProposal } from './DesignProposal.js';
+import type { Isco2145SchemeEntry } from './Isco2145SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,31 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace SafetyReviewRecord {
+export namespace Isco2145Receipt {
   export type PropertyKeys =
-    | 'complianceStatus'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'hazardFindings'
-    | 'reviewedAt'
-    | 'reviewType'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly parentProposal: $SingleLinkAccessor<DesignProposal>;
+    readonly schemeEntry: $SingleLinkAccessor<Isco2145SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'ComplianceStatus'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly complianceStatus: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -55,12 +58,6 @@ export namespace SafetyReviewRecord {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -73,21 +70,39 @@ export namespace SafetyReviewRecord {
     /**
      *   property status: active
      *
-     *   display name: 'HazardFindings'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly hazardFindings: $PropType['string'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ReviewedAt'
+     *   display name: 'ReceiptId'
      */
-    readonly reviewedAt: $PropType['timestamp'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'ReviewType'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly reviewType: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'RootCid'
+     */
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -100,38 +115,44 @@ export namespace SafetyReviewRecord {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<SafetyReviewRecord, SafetyReviewRecord.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco2145Receipt, Isco2145Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof SafetyReviewRecord.Props = keyof SafetyReviewRecord.Props,
-  > = $Osdk.Instance<SafetyReviewRecord, OPTIONS, K>;
+    K extends keyof Isco2145Receipt.Props = keyof Isco2145Receipt.Props,
+  > = $Osdk.Instance<Isco2145Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof SafetyReviewRecord.Props = keyof SafetyReviewRecord.Props,
+    K extends keyof Isco2145Receipt.Props = keyof Isco2145Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface SafetyReviewRecord extends $ObjectTypeDefinition {
+export interface Isco2145Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'SafetyReviewRecord';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isco2145Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: SafetyReviewRecord.ObjectSet;
-    props: SafetyReviewRecord.Props;
-    linksType: SafetyReviewRecord.Links;
-    strictProps: SafetyReviewRecord.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'SafetyReviewRecord';
-    description: 'A safety review artifact associated with a design proposal, tracking hazard assessment and compliance.';
-    displayName: 'Safety Review Record';
+    objectSet: Isco2145Receipt.ObjectSet;
+    props: Isco2145Receipt.Props;
+    linksType: Isco2145Receipt.Links;
+    strictProps: Isco2145Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isco2145Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISCO-2145.';
+    displayName: 'ISCO-2145 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -139,24 +160,24 @@ export interface SafetyReviewRecord extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      parentProposal: $ObjectMetadata.Link<DesignProposal, false>;
+      schemeEntry: $ObjectMetadata.Link<Isco2145SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'ComplianceStatus'
+       *   display name: 'CanonicalTargetId'
        */
-      complianceStatus: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -172,12 +193,6 @@ export interface SafetyReviewRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -190,21 +205,39 @@ export interface SafetyReviewRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'HazardFindings'
+       *   display name: 'OntologyVerificationState'
        */
-      hazardFindings: $PropertyDef<'string', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ReviewedAt'
+       *   display name: 'ReceiptId'
        */
-      reviewedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ReviewType'
+       *   display name: 'RepositoryAnchorId'
        */
-      reviewType: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'RootCid'
+       */
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -217,22 +250,28 @@ export interface SafetyReviewRecord extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.SafetyReviewRecord';
+    rid: 'ri.Isco2145Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const SafetyReviewRecord = {
+export const Isco2145Receipt = {
   type: 'object',
-  apiName: 'SafetyReviewRecord',
+  apiName: 'Isco2145Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.SafetyReviewRecord',
+    rid: 'ri.Isco2145Receipt',
   },
-} satisfies SafetyReviewRecord & { internalDoNotUseMetadata: { rid: string } } as SafetyReviewRecord;
+} satisfies Isco2145Receipt & { internalDoNotUseMetadata: { rid: string } } as Isco2145Receipt;
